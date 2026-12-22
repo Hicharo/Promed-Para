@@ -26,7 +26,7 @@ final class Updater {
     /** The newest version name when it is newer than the installed one, else null (used by the background service). */
     static String latest(android.content.Context context, String savedAddress) {
         try {
-            String base = Relay.isRelayAddress(savedAddress) ? "https://github.com/Virus-101/Promed-Para/releases/latest/download" : savedAddress;
+            String base = Relay.isRelayAddress(savedAddress) ? "https://github.com/Hicharo/Promed-Para/releases/latest/download" : savedAddress;
             if (base == null || base.isEmpty()) return null;
             HttpURLConnection c = (HttpURLConnection) new URL(base + "/android-version.json").openConnection();
             c.setConnectTimeout(5000); c.setReadTimeout(5000);
@@ -48,7 +48,7 @@ final class Updater {
     static void backgroundInstall(final Context context, final String savedAddress, final Listener listener) {
         try {
             if (Build.VERSION.SDK_INT >= 26 && !context.getPackageManager().canRequestPackageInstalls()) { listener.finished(false, "Autorisation d’installation manquante"); return; }
-            final String base = Relay.isRelayAddress(savedAddress) ? "https://github.com/Virus-101/Promed-Para/releases/latest/download" : savedAddress;
+            final String base = Relay.isRelayAddress(savedAddress) ? "https://github.com/Hicharo/Promed-Para/releases/latest/download" : savedAddress;
             PackageInstaller installer = context.getPackageManager().getPackageInstaller();
             PackageInstaller.SessionParams params = new PackageInstaller.SessionParams(PackageInstaller.SessionParams.MODE_FULL_INSTALL);
             if (Build.VERSION.SDK_INT >= 31) params.setRequireUserAction(PackageInstaller.SessionParams.USER_ACTION_NOT_REQUIRED);
@@ -86,7 +86,7 @@ final class Updater {
 
     static void check(final Activity activity, final String savedAddress, final String apkName) {
         // away from the shop Wi-Fi the files come from the public GitHub release instead of the till
-        final String base = Relay.isRelayAddress(savedAddress) ? "https://github.com/Virus-101/Promed-Para/releases/latest/download" : savedAddress;
+        final String base = Relay.isRelayAddress(savedAddress) ? "https://github.com/Hicharo/Promed-Para/releases/latest/download" : savedAddress;
         if (asked || base == null || base.isEmpty()) return;
         new Thread(() -> {
             try {

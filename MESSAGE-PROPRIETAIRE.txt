@@ -6,13 +6,13 @@ Bonjour,
 Voici les deux applications de la caisse PromedPara. Les liens ci-dessous marchent depuis n'importe quel appareil.
 
 Page avec les deux téléchargements :
-https://github.com/Virus-101/Promed-Para/releases/tag/telechargements
+https://github.com/Hicharo/Promed-Para/releases/tag/telechargements
 
 
 1) TÉLÉPHONE DU PROPRIÉTAIRE (Android)
 --------------------------------------
 Téléchargement direct :
-https://github.com/Virus-101/Promed-Para/releases/download/telechargements/PromedPara-Owner.apk
+https://github.com/Hicharo/Promed-Para/releases/download/telechargements/PromedPara-Owner.apk
 
 - Ouvrez le lien dans Chrome sur le téléphone, puis touchez « Télécharger ».
 - Ouvrez le fichier. Si Android dit « installation bloquée », touchez « Paramètres » et autorisez
@@ -31,7 +31,7 @@ https://github.com/Virus-101/Promed-Para/releases/download/telechargements/Prome
 2) PC DE LA CAISSE (Windows 7, 10 ou 11)
 ----------------------------------------
 Téléchargement direct (environ 92 Mo) :
-https://github.com/Virus-101/Promed-Para/releases/download/telechargements/PromedPara-Caisse-Windows.zip
+https://github.com/Hicharo/Promed-Para/releases/download/telechargements/PromedPara-Caisse-Windows.zip
 
 - Téléchargez le fichier, faites un clic droit puis « Extraire tout... ».
 - Dans le dossier extrait, double-cliquez sur « 1-VERIFIER-LE-SYSTEME.bat » (contrôle du PC),
